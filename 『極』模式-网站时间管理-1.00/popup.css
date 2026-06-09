@@ -1,0 +1,187 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 340px;
+  margin: 0;
+  background: #18080b;
+  color: #fff7f7;
+  font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+}
+
+main {
+  padding: 14px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.mark {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #c90025;
+  box-shadow: 0 0 0 3px rgba(255, 235, 235, 0.88), 0 8px 20px rgba(90, 0, 12, 0.55);
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 42px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: 17px;
+  letter-spacing: 0;
+}
+
+p {
+  margin: 3px 0 0;
+  color: #e7c3ca;
+  font-size: 12px;
+}
+
+section {
+  margin-top: 12px;
+}
+
+.quick-add {
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #261014;
+}
+
+label {
+  display: grid;
+  gap: 5px;
+  color: #f3d6dc;
+  font-size: 12px;
+}
+
+input {
+  width: 100%;
+  height: 34px;
+  border: 1px solid #70303b;
+  border-radius: 6px;
+  padding: 0 9px;
+  background: #fff7f7;
+  color: #1f0d10;
+  font: inherit;
+}
+
+.input-with-unit {
+  position: relative;
+}
+
+.input-with-unit input {
+  padding-right: 44px;
+}
+
+.input-with-unit b {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  color: #6b4850;
+  font-size: 12px;
+  transform: translateY(-50%);
+}
+
+button {
+  height: 34px;
+  border: 0;
+  border-radius: 6px;
+  background: #d60027;
+  color: #ffffff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 800;
+}
+
+button:hover {
+  background: #f00031;
+}
+
+.list-title {
+  margin-bottom: 8px;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.site-list {
+  display: grid;
+  gap: 8px;
+}
+
+.site-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 116px 48px;
+  align-items: center;
+  gap: 7px;
+  padding: 9px;
+  border-radius: 8px;
+  background: #261014;
+}
+
+.domain {
+  min-width: 0;
+  overflow: hidden;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 800;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.time-control {
+  display: grid;
+  grid-template-columns: 28px 1fr 28px;
+  align-items: center;
+  gap: 4px;
+}
+
+.time-control .step {
+  width: 28px;
+  height: 30px;
+  padding: 0;
+  background: #5b202b;
+  font-size: 16px;
+}
+
+.time-control .step:hover {
+  background: #7a2a37;
+}
+
+.time-control .minutes {
+  min-width: 0;
+  color: #fff7f7;
+  font-size: 12px;
+  font-weight: 800;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.remove {
+  height: 30px;
+  background: #4e2028;
+  font-size: 12px;
+}
+
+.remove:hover {
+  background: #6c2934;
+}
+
+.empty-state {
+  display: none;
+  margin: 0;
+  padding: 14px;
+  border-radius: 8px;
+  background: #261014;
+  text-align: center;
+}

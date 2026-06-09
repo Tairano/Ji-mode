@@ -1,0 +1,122 @@
+#wlb-ball,
+#wlb-info-panel,
+#wlb-overlay,
+#wlb-overlay * {
+  box-sizing: border-box;
+}
+
+#wlb-ball {
+  position: fixed;
+  right: 22px;
+  bottom: 96px;
+  z-index: 2147483647;
+  width: 58px;
+  height: 58px;
+  border: 0;
+  border-radius: 50%;
+  background: #c90025;
+  color: #fff7f7;
+  box-shadow: 0 0 0 4px rgba(255, 235, 235, 0.86), 0 10px 26px rgba(65, 0, 10, 0.58);
+  cursor: grab;
+  font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  font-size: 25px;
+  font-weight: 900;
+  line-height: 58px;
+  text-align: center;
+  user-select: none;
+  touch-action: none;
+}
+
+#wlb-ball[data-state="blocked"] {
+  background: #f00031;
+}
+
+#wlb-ball:active {
+  cursor: grabbing;
+}
+
+#wlb-info-panel {
+  position: fixed;
+  z-index: 2147483647;
+  min-width: 86px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: #260c11;
+  color: #fff7f7;
+  box-shadow: 0 12px 30px rgba(40, 0, 8, 0.48);
+  font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  font-size: 22px;
+  font-weight: 900;
+  line-height: 1;
+  text-align: center;
+  user-select: none;
+}
+
+#wlb-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483646;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: rgba(15, 0, 4, 0.96);
+  color: #ffffff;
+  font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+}
+
+#wlb-overlay .wlb-overlay-box {
+  width: min(430px, 100%);
+  padding: 30px 24px;
+  border-radius: 8px;
+  background: #260c11;
+  text-align: center;
+  box-shadow: 0 22px 70px rgba(0, 0, 0, 0.55);
+}
+
+#wlb-overlay .wlb-overlay-mark {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  background: #d60027;
+  box-shadow: 0 0 0 4px rgba(255, 230, 230, 0.86), 0 12px 28px rgba(120, 0, 18, 0.72);
+  font-size: 28px;
+  font-weight: 900;
+  line-height: 64px;
+}
+
+#wlb-overlay h1 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 900;
+  letter-spacing: 0;
+}
+
+#wlb-overlay p {
+  margin: 12px 0 22px;
+  color: #f5d9df;
+  font-size: 15px;
+}
+
+#wlb-overlay .wlb-overlay-actions {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+#wlb-overlay button {
+  height: 38px;
+  border: 0;
+  border-radius: 6px;
+  background: #d60027;
+  color: #ffffff;
+  cursor: pointer;
+  font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+#wlb-overlay button:hover {
+  background: #f00031;
+}

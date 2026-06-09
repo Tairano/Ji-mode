@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Web Limit Ball</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="mark">&#26997;</div>
+        <div>
+          <h1>&#12302;&#26997;&#12303;&#27169;&#24335;</h1>
+          <p id="current-host">&#35835;&#21462;&#24403;&#21069;&#32593;&#31449;&#20013;...</p>
+        </div>
+      </header>
+
+      <section class="quick-add">
+        <label>
+          <span>&#40664;&#35748;&#26102;&#38271;</span>
+          <div class="time-control current-time-control">
+            <button id="current-minus" class="step" type="button">-</button>
+            <span id="current-minutes" class="minutes">30min</span>
+            <button id="current-plus" class="step" type="button">+</button>
+          </div>
+        </label>
+        <button id="add-current" type="button">&#28155;&#21152;&#24403;&#21069;&#32593;&#31449;</button>
+      </section>
+
+      <section>
+        <div class="list-title">&#32593;&#31449;&#21517;&#21333;</div>
+        <div id="site-list" class="site-list"></div>
+        <p id="empty-state" class="empty-state">&#36824;&#27809;&#26377;&#28155;&#21152;&#32593;&#31449;&#12290;</p>
+      </section>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
